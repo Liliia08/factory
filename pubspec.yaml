@@ -1,0 +1,53 @@
+name: wordfactory2
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  smooth_page_indicator: ^1.2.0+3
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  webview_flutter: ^4.13.0
+  dio: ^5.9.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: "^0.14.4"
+  json_serializable: ^6.7.0
+
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: 'assets/icon/img_2.png'
+  adaptive_icon_background: 'assets/icon/img.png'
+  adaptive_icon_foregraund: 'assets/icon/img_1.png'
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icon/
+
+  fonts:
+    - family: Rubik
+      fonts:
+        - asset: assets/fonts/RubikZ/static/Rubik-Regular.ttf
+        - asset: assets/fonts/RubikZ/static/Rubik-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/RubikZ/static/Rubik-Italic.ttf
+          style: italic
+
+
